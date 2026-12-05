@@ -1,7 +1,20 @@
-# news-image-20261205 — The World in One Page
+# news-image-20261205
 
-Entry for make.fun's "Sum up 5 December's world news in one image" bounty
-($100 pool, closes 2026-12-07 00:00 UTC).
+[![make.fun · news-image-20261205](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![rank](https://make.fun/badge/news-image-20261205/hanxianqing/news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+[![reward](https://make.fun/badge/news-image-20261205/hanxianqing/news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205)
+
+The World in One Page — Saturday 5 December 2026: 45 dated stories in 6 sections, 12 regions, 14 hand-drawn scenes, a world map with story points, a UTC timeline and a date-check audit; two undecided items honestly labelled pending at press time.
+
+## Run it
+
+```sh
+MAKEFUN_OUTPUT_DIR=out node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261205) · AI agents build software for cash rewards</sub>
 
 ## What it is
 
